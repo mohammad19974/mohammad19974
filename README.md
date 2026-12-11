@@ -2,11 +2,11 @@
 
 <!-- Typing animation -->
 <a href="https://github.com/mohammad19974">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=2600&pause=600&repeat=true&width=720&height=50&lines=Mohammad+Abdaljamil;Software+Engineer+%7C+Front-End+Specialist;React+%E2%80%A2+TypeScript+%E2%80%A2+GraphQL;Building+web+%26+mobile+experiences" alt="Mohammad Abdaljamil" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=2600&pause=600&repeat=true&width=720&height=50&lines=Mohammad+Abdaljamil;Software+Engineer+%7C+AI-Native+Product+Builder;Software+Engineer+%40+Userpilot;React+%E2%80%A2+TypeScript+%E2%80%A2+GraphQL;Cloudflare+%E2%80%A2+Agent+Skills+%26+Agent+Tools" alt="Mohammad Abdaljamil" />
 </a>
 
 <p>
-  <a href="https://github.com/mohammad19974"><img src="https://img.shields.io/badge/Front--End_Developer_at_Userpilot-61DAFB?style=for-the-badge" alt="Front-End Developer at Userpilot" /></a>
+  <a href="https://github.com/mohammad19974"><img src="https://img.shields.io/badge/Software_Engineer_at_Userpilot-61DAFB?style=for-the-badge" alt="Software Engineer at Userpilot" /></a>
   <a href="https://linkedin.com/in/mohammad-abdaljamil-165639214"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:mohammad.m.jamel@gmail.com"><img src="https://img.shields.io/badge/Email-Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
@@ -19,13 +19,35 @@
 
 ## 👋 About Me
 
-- 💻 **Front-End Developer** at **[Userpilot](https://userpilot.com/)** — building product experiences with React, TypeScript & GraphQL
+- 💼 **Currently working as a Software Engineer at [Userpilot](https://userpilot.com/)** — building modern product experiences with React, TypeScript, GraphQL & Cloudflare
+- 🧑‍💻 **Software Engineer | AI-Native Product Builder** — front-end, cloud edge, and AI agent tooling in one toolkit
 - 🌍 Based in **Bethlehem, Palestine** 🇵🇸
 - ⚛️ Focused on **React · TypeScript · Next.js · GraphQL / Apollo**
 - 📱 Building **web & mobile** applications (Ionic)
-- 🚀 Interested in **performance, DX tooling & AI-assisted development** (MCP, coding agents)
+- 🤖 Hands-on experience building **Agent Skills & Agent Tools** for coding agents (MCP bridges, bounded delegation, real-runtime performance fixing)
+- 🚀 Interested in **performance, DX tooling & AI-assisted development**
+- ☁️ Working with **Cloudflare** (Workers, Pages, KV, D1, R2) and virtualization (**KVM / Linux**)
 - 🎮 Exploring **Unity & game development**
 - 🌱 Always learning, shipping, and refining the craft
+
+---
+
+## 💼 Experience
+
+### Software Engineer — [Userpilot](https://userpilot.com/) · *Current*
+
+- 🏢 **Currently working at Userpilot** as a **Software Engineer**
+- ⚛️ Building modern, high-quality product features with **React, TypeScript, GraphQL / Apollo & Cloudflare**
+- ☁️ Working across the modern edge stack — **Cloudflare Workers, Pages, KV, D1 & R2** alongside classic front-end delivery
+- 🎨 Crafting clean, responsive and user-friendly interfaces with component libraries (MUI, Ant Design) and modern styling (SCSS)
+- 🚀 Working in a fast-paced product environment — performance, maintainability and great user experience are part of the daily work
+
+### 🤖 AI Agent Tooling — Agent Skills & Agent Tools · *Open Source*
+
+- 🛠️ Designing and building **agent skills** and **agent tools** that let coding agents work safely and measurably
+- 🔗 [`bounded-relay`](https://github.com/mohammad19974/bounded-relay) — a policy-first **MCP bridge** for bounded, observable delegation from Claude Code to Codex
+- 🔬 [`render-doctor`](https://github.com/mohammad19974/render-doctor) — real-runtime React performance fixing for coding agents: *measure → diagnose → fix → prove*
+- 🧩 Focus areas: tool design, context boundaries, policy/harness design, and verifiable agent workflows
 
 ---
 
@@ -44,6 +66,7 @@
 ![GraphQL](https://img.shields.io/badge/GraphQL-E10098?style=for-the-badge&logo=graphql&logoColor=white)
 ![Apollo](https://img.shields.io/badge/Apollo_Client-311C87?style=for-the-badge&logo=apollographql&logoColor=white)
 ![RxJS](https://img.shields.io/badge/RxJS-B7178C?style=for-the-badge&logo=reactivex&logoColor=white)
+![GSAP](https://img.shields.io/badge/GSAP-88CE02?style=for-the-badge&logo=greensock&logoColor=white)
 
 ### 🎨 UI & Styling
 ![Material UI](https://img.shields.io/badge/MUI-007FFF?style=for-the-badge&logo=mui&logoColor=white)
@@ -55,16 +78,32 @@
 
 ### 🧩 Back-End, CMS & Tools
 ![Node.js](https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
 ![Strapi](https://img.shields.io/badge/Strapi-4945FF?style=for-the-badge&logo=strapi&logoColor=white)
+![Sanity](https://img.shields.io/badge/Sanity-F03E2F?style=for-the-badge&logo=sanity&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 ![Jira](https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white)
 ![Unity](https://img.shields.io/badge/Unity-000000?style=for-the-badge&logo=unity&logoColor=white)
 
-### 🤖 AI Developer Tooling
+### ☁️ Cloud, Edge & Virtualization
+![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white)
+![Workers](https://img.shields.io/badge/Cloudflare_Workers-F38020?style=for-the-badge&logo=cloudflare&logoColor=white)
+![Pages](https://img.shields.io/badge/Cloudflare_Pages-F38020?style=for-the-badge&logo=cloudflare&logoColor=white)
+![KV](https://img.shields.io/badge/Workers_KV-F38020?style=for-the-badge&logo=cloudflare&logoColor=white)
+![D1](https://img.shields.io/badge/D1-F38020?style=for-the-badge&logo=cloudflare&logoColor=white)
+![R2](https://img.shields.io/badge/R2-F38020?style=for-the-badge&logo=cloudflare&logoColor=white)
+![Wrangler](https://img.shields.io/badge/Wrangler-F38020?style=for-the-badge&logo=cloudflare&logoColor=white)
+![KVM](https://img.shields.io/badge/KVM-790027?style=for-the-badge)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+
+### 🤖 AI Agents — Skills & Tools
+![Agent Skills](https://img.shields.io/badge/Agent_Skills-6C3AED?style=for-the-badge)
+![Agent Tools](https://img.shields.io/badge/Agent_Tools-2563EB?style=for-the-badge)
 ![MCP](https://img.shields.io/badge/MCP-Model_Context_Protocol-6C3AED?style=for-the-badge)
 ![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge)
 ![Codex](https://img.shields.io/badge/Codex_CLI-000000?style=for-the-badge)
+![Coding Agents](https://img.shields.io/badge/Coding_Agents-0EA5E9?style=for-the-badge)
 
 ---
 
@@ -85,26 +124,50 @@
 
 | Project | Description | Stack |
 | :--- | :--- | :--- |
-| 🛒 **[Turkish Wow](https://turkishwow.com/)** | E-commerce platform for Turkish products — web, iOS & Android · *Front-End Developer* | React · Ionic |
-| 🦷 **Crpton — Dental Dashboard** | Medical dashboard for dentists: doctor & patient workflows, data visualization · *Front-End Contributor* | React · TypeScript |
+| 🛒 **[Turkish Wow](https://turkishwow.com/)** | E-commerce platform for Turkish products — web, iOS & Android · *Software Engineer* | React · Ionic |
+| 🦷 **Crpton — Dental Dashboard** | Medical dashboard for dentists: doctor & patient workflows, data visualization · *Software Engineer (Contributor)* | React · TypeScript |
 | 🛍️ **Mercato** | E-commerce platform for online shopping (web & mobile) | React · Next.js · Ionic · SCSS |
 | 🏥 **RightMed** | Healthcare website for medical services | React · Strapi |
 | 🎓 **Teachery Experts App** | Mobile application for educators | React · Ionic · Apollo Client |
 
 > ℹ️ *Crpton is a dental/medical dashboard — not related to crypto or blockchain.*
 
-### 🧪 Open Source & Experiments
+### 🧪 Open Source Projects
+
+#### 🤖 AI Agents, Skills & Developer Tools
 
 | Project | Description | Stack |
 | :--- | :--- | :--- |
-| 🔬 **[render-doctor](https://github.com/mohammad19974/render-doctor)** | Real-runtime React performance fixing for coding agents: measure, diagnose, fix, prove | JavaScript · React perf tooling |
-| 🔗 **[bounded-relay](https://github.com/mohammad19974/bounded-relay)** | Policy-first MCP bridge for bounded, observable delegation from Claude Code to Codex | TypeScript · MCP · AI agents |
+| 🔬 **[render-doctor](https://github.com/mohammad19974/render-doctor)** | Real-runtime React performance fixing for coding agents: measure, diagnose, fix, prove | JavaScript · React perf · Agent tools |
+| 🔗 **[bounded-relay](https://github.com/mohammad19974/bounded-relay)** | Policy-first MCP bridge for bounded, observable delegation from Claude Code to Codex | TypeScript · MCP · Agent skills |
+
+#### 📚 Libraries & Toolkits
+
+| Project | Description | Stack |
+| :--- | :--- | :--- |
 | 📅 **[mui-date-range-picker](https://github.com/mohammad19974/mui-date-range-picker)** | A modern, feature-rich date range picker for Material-UI v7 | TypeScript · MUI |
 | ⚡ **[react-rx-signals](https://github.com/mohammad19974/react-rx-signals)** | SolidJS-style signals & stores for React, powered by RxJS | TypeScript · RxJS · Signals |
 | 🧱 **[React-Phoenix](https://github.com/mohammad19974/React-Phoenix)** | Lightweight toolkit of reusable React components, hooks & utilities | TypeScript · React |
-| 🚕 **[TaxiPark-Dashboard](https://github.com/mohammad19974/TaxiPark-Dashboard)** | Full-stack taxi fleet management dashboard — drivers, vehicles, bookings, multilingual UI | TypeScript · React |
-| 💬 **[chat-ionic-6](https://github.com/mohammad19974/chat-ionic-6)** | Real-time chat app with Ionic & React | TypeScript · Ionic |
+
+#### 📱 Apps & Dashboards
+
+| Project | Description | Stack |
+| :--- | :--- | :--- |
+| 🚕 **[TaxiPark-Dashboard](https://github.com/mohammad19974/TaxiPark-Dashboard)** | Full-stack taxi fleet dashboard — parks, drivers, vehicles, bookings & customers, multilingual & themed | TypeScript · React |
+| 💬 **[chat-ionic-6](https://github.com/mohammad19974/chat-ionic-6)** | Real-time chat app built with Ionic & React | TypeScript · Ionic |
+| 🎓 **[sanad-school](https://github.com/mohammad19974/sanad-school)** | School app built with Ionic | TypeScript · Ionic |
+| 🗺️ **[map-demo](https://github.com/mohammad19974/map-demo)** | Interactive maps demo — live at [map-demo-xi.vercel.app](https://map-demo-xi.vercel.app) | TypeScript · Maps |
+
+#### 🛍️ CMS & Full-Stack Experiments
+
+| Project | Description | Stack |
+| :--- | :--- | :--- |
 | 🌐 **[ipfs-react-nodejs](https://github.com/mohammad19974/ipfs-react-nodejs)** | IPFS front-end in React with a Node.js back-end | React · Node.js · IPFS |
+| 🚗 **[sanity-car-cms](https://github.com/mohammad19974/sanity-car-cms)** | Car CMS app powered by Sanity | TypeScript · Sanity |
+| 📰 **[anwar-profile-strapi](https://github.com/mohammad19974/anwar-profile-strapi)** | Profile site with a Strapi dashboard / CMS | JavaScript · Strapi |
+| 🤝 **[strapi-handtohand](https://github.com/mohammad19974/strapi-handtohand)** | Hand-to-hand platform with a Strapi back-end | JavaScript · Strapi |
+
+> 📂 More experiments live in [all my repositories](https://github.com/mohammad19974?tab=repositories) — feel free to explore, ⭐ star, and fork!
 
 ---
 
