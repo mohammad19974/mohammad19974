@@ -24,6 +24,7 @@
 - 🌍 Based in **Bethlehem, Palestine** 🇵🇸
 - ⚛️ Focused on **React · TypeScript · Next.js · GraphQL / Apollo**
 - 📱 Building **web & mobile** applications (Ionic)
+- 🧩 Building scalable **back-end systems** — NestJS · BullMQ · Prisma · PostgreSQL · Redis
 - 🤖 Hands-on experience building **Agent Skills & Agent Tools** for coding agents (MCP bridges, bounded delegation, real-runtime performance fixing)
 - 🚀 Interested in **performance, DX tooling & AI-assisted development**
 - ☁️ Working with **Cloudflare** (Workers, Pages, KV, D1, R2) and virtualization (**KVM / Linux**)
@@ -48,6 +49,14 @@
 - 🔗 [`bounded-relay`](https://github.com/mohammad19974/bounded-relay) — a policy-first **MCP bridge** for bounded, observable delegation from Claude Code to Codex
 - 🔬 [`render-doctor`](https://github.com/mohammad19974/render-doctor) — real-runtime React performance fixing for coding agents: *measure → diagnose → fix → prove*
 - 🧩 Focus areas: tool design, context boundaries, policy/harness design, and verifiable agent workflows
+
+### 🧩 Back-End Engineering
+
+- 🏗️ Building production **APIs & background workers** with **NestJS / Express** on Node.js
+- 📬 Designing **job queues & workers** with **BullMQ + Redis** (scheduled jobs, retries, throttling, rate-limiting)
+- 🗄️ Modeling data with **Prisma + PostgreSQL** (`pg`) — plus real-time & analytics data with **Redis, Socket.IO and ClickHouse**
+- 🔌 Real-time features with **WebSockets (Socket.IO)**, secure auth with **JWT / Passport**, and documented APIs with **Swagger / OpenAPI**
+- ☁️ Shipping and operating services with **Docker, Kubernetes, Terraform & Nginx** — file storage on **AWS S3**, structured logging & monitoring, and automated tests with **Jest**
 
 ---
 
@@ -76,11 +85,31 @@
 ### 📱 Mobile & Cross-Platform
 ![Ionic](https://img.shields.io/badge/Ionic-3880FF?style=for-the-badge&logo=ionic&logoColor=white)
 
-### 🧩 Back-End, CMS & Tools
+### 🧩 Back-End & APIs
+![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
+![BullMQ](https://img.shields.io/badge/BullMQ-7C3AED?style=for-the-badge)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
+![Socket.IO](https://img.shields.io/badge/Socket.IO-010101?style=for-the-badge&logo=socketdotio&logoColor=white)
+![JWT](https://img.shields.io/badge/JWT_Auth-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white)
+![Swagger](https://img.shields.io/badge/Swagger_OpenAPI-85EA2D?style=for-the-badge&logo=swagger&logoColor=black)
+
+### 🗄️ Databases & CMS
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white)
+![ClickHouse](https://img.shields.io/badge/ClickHouse-FFD801?style=for-the-badge&logo=clickhouse&logoColor=black)
 ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
 ![Strapi](https://img.shields.io/badge/Strapi-4945FF?style=for-the-badge&logo=strapi&logoColor=white)
 ![Sanity](https://img.shields.io/badge/Sanity-F03E2F?style=for-the-badge&logo=sanity&logoColor=white)
+
+### 🛠️ Tools, DevOps & Platforms
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
+![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=for-the-badge&logo=terraform&logoColor=white)
+![Nginx](https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white)
+![AWS S3](https://img.shields.io/badge/AWS_S3-569A31?style=for-the-badge&logo=amazons3&logoColor=white)
+![Jest](https://img.shields.io/badge/Jest-C21325?style=for-the-badge&logo=jest&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 ![Jira](https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white)
